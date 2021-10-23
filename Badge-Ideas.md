@@ -1,5 +1,3 @@
-# Badges
-
 * [ ] "First Step": Login for the first Time
 * [ ] "Night Owl": Check your Stats between 00:00 and 06:00
 * [ ] "Streak": Login once a week for 3 weeks consecutiv
